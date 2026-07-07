@@ -1,0 +1,119 @@
+*{
+    margin: 0px;
+    padding: 0px;
+}
+ a{
+  text-decoration: none;
+  color: black;
+}
+.a:hover{
+    color: #FF7500;
+}
+
+li{
+    list-style: none ;
+}
+.bosh{
+    width: 1200px;height: 96;
+    display: flex;
+    gap: 32px;
+    justify-content: center;
+    align-items: center;
+}
+.b1{
+    margin-left: 236px;
+    color:#000000;
+}
+.b2{
+    color: #000000;
+}
+.b3{
+    color: #000000;
+}
+.b4{
+    color: #000000;
+}
+.b5{
+    background-color: #FF7500;
+    color: #000000;
+    border-radius: 4px;
+    padding: 12px 24px;
+    
+}
+.b5:hover{
+     color: rgb(255, 255, 255);
+    background-color: #f8943c;
+    transition: 800ms;
+    transform: scale(1.1);
+}
+.book{
+    width: 510px;
+    height: 510px;
+    border-radius: 8px;
+     margin-left: 180px;
+}
+.main{
+    width: 387px;
+    height: 328px;
+}
+.main-text{
+    margin-top: 43px;
+    margin-right: 48px;
+    margin-bottom: 24px;
+    font-size: 40px;
+}
+.main-init{
+   margin-bottom: 32px; 
+   font-size: 16px;
+}
+.mc{
+    display: flex;
+    background-color: rgb(21,21,21);
+    color: white;
+    padding-left: 155px;
+    padding-top: 60px;
+    
+}
+.nega-text{
+    font-size: 72px;
+    margin-bottom: 72px;
+
+}
+.nega-box3{
+    display: flex;
+   gap: 40px;
+}
+.cta{
+    width: 440px;
+   height: 291px;
+}
+.cta-box{
+    display: flex;
+}
+.cta-text{
+    margin-right: 67px;
+    font-size: 40px;
+    margin-bottom: 24px;
+}
+.cta-text-init{
+    margin-top: 12px;
+    margin-bottom: 24px;
+}
+.kitob{
+    color: #FF7500;
+}
+.footer-nav{
+    display: flex;
+    gap: 16px;
+    justify-content: center;
+    align-items: center;
+}
+.oson{
+    display: flex;
+    gap: 68px;
+}
+.berish{
+    background-color: #FF7500;
+    border-radius: 4px;
+    padding: 12px 24px;
+}
